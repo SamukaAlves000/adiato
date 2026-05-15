@@ -1,0 +1,524 @@
+<app-navbar></app-navbar>
+
+<main class="overflow-hidden">
+  <!-- Hero Section -->
+  <section id="inicio" class="relative min-h-screen flex items-center pt-20">
+    <!-- Video Background Mock -->
+    <div class="absolute inset-0 z-0">
+      <div class="absolute inset-0 bg-gradient-to-b from-bg-dark/95 via-bg-dark/70 to-white z-10"></div>
+      <img 
+        src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?q=80&w=2670&auto=format&fit=crop" 
+        alt="Agricultura Tocantins"
+        class="w-full h-full object-cover hero-mask"
+      >
+    </div>
+
+    <!-- Animated Blobs -->
+    <div class="absolute top-1/4 -left-20 w-80 h-80 bg-adiato-gray-1/20 rounded-full blob z-0 opacity-50"></div>
+    <div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-primary-dark/10 rounded-full blob z-0 opacity-30"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-20">
+      <div class="max-w-3xl">
+        <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/15 backdrop-blur-md rounded-full border border-white/25 text-white text-sm font-bold mb-8 fade-in shadow-lg">
+          <lucide-angular [img]="ShieldCheck" class="w-4 h-4 text-primary"></lucide-angular>
+          Gestão Responsável de Embalagens • Tocantins
+        </div>
+        <h1 class="text-5xl md:text-7xl font-bold leading-[1.1] text-white mb-8 fade-in">
+          Transformando o descarte em <span class="gradient-text">sustentabilidade</span>
+        </h1>
+        <p class="text-xl text-adiato-gray-1 mb-10 leading-relaxed fade-in font-medium">
+          A ADIATO promove o recebimento e destinação correta de embalagens vazias de defensivos agrícolas, preservando o meio ambiente e fortalecendo o agronegócio sustentável no Tocantins.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 fade-in">
+          <a href="#agendar" class="bg-primary hover:bg-primary-dark text-white px-8 py-4 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 transition-all hover:scale-105 hover:shadow-xl hover:shadow-primary/20">
+            <lucide-angular [img]="Calendar" class="w-6 h-6"></lucide-angular>
+            Agendar Entrega
+          </a>
+          <a href="#sobre" class="bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-2xl font-bold text-lg flex items-center justify-center gap-3 transition-all">
+            Conhecer Projeto
+            <lucide-angular [img]="ArrowRight" class="w-5 h-5"></lucide-angular>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-20 fade-in text-shadow-sm">
+          <div class="p-6 bg-white/20 backdrop-blur-lg rounded-3xl border border-white/30 space-y-1 shadow-xl">
+            <p class="text-3xl font-black text-white tracking-tighter text-glow">+200t</p>
+            <p class="text-xs text-white uppercase font-bold tracking-wider">Recolhidas / ano</p>
+          </div>
+          <div class="p-6 bg-white/20 backdrop-blur-lg rounded-3xl border border-white/30 space-y-1 shadow-xl">
+            <p class="text-3xl font-black text-white tracking-tighter text-glow">+98</p>
+            <p class="text-xs text-white uppercase font-bold tracking-wider">Ações Itinerantes</p>
+          </div>
+          <div class="p-6 bg-white/20 backdrop-blur-lg rounded-3xl border border-white/30 space-y-1 shadow-xl">
+            <p class="text-3xl font-black text-white tracking-tighter text-glow">100%</p>
+            <p class="text-xs text-white uppercase font-bold tracking-wider">Destinação Legal</p>
+          </div>
+          <div class="p-6 bg-white/20 backdrop-blur-lg rounded-3xl border border-white/30 space-y-1 shadow-xl">
+            <p class="text-3xl font-black text-white tracking-tighter text-glow">SUL</p>
+            <p class="text-xs text-white uppercase font-bold tracking-wider">Líder Regional</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre Section -->
+  <section id="sobre" class="py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-20 items-center">
+        <div class="relative">
+          <div class="aspect-square rounded-3xl overflow-hidden shadow-2xl relative z-10 border-8 border-bg-light">
+            <img src="https://images.unsplash.com/photo-1589923188900-85dae523342b?q=80&w=2670&auto=format&fit=crop" alt="Campo Tocantins" class="w-full h-full object-cover scale-in">
+          </div>
+          <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-adiato-gray-1/30 rounded-full -z-10 blur-3xl"></div>
+          
+          <!-- Info Floating Card -->
+          <div class="absolute -bottom-6 -left-6 glass-dark p-8 rounded-3xl z-20 space-y-4 max-w-xs shadow-2xl scale-in">
+            <div class="w-12 h-12 bg-primary rounded-xl flex items-center justify-center text-white">
+              <lucide-angular [img]="Users" class="w-6 h-6"></lucide-angular>
+            </div>
+            <p class="text-white font-bold">ADIATO: Sustentabilidade real no agronegócio desde 2012.</p>
+          </div>
+        </div>
+
+        <div class="space-y-8">
+          <div class="space-y-2">
+            <span class="text-primary font-bold tracking-widest uppercase text-sm">Institucional</span>
+            <h2 class="text-4xl md:text-5xl font-extrabold text-adiato-dark leading-tight">Compromisso com o <span class="bg-adiato-gray-1/20 px-2 rounded-lg">Tocantins</span></h2>
+          </div>
+          <p class="text-lg text-adiato-gray-2 leading-relaxed font-medium">
+            A ADIATO nasceu da necessidade de promover a destinação ambientalmente correta das embalagens vazias de defensivos agrícolas, contribuindo diretamente para a preservação ambiental e segurança no campo.
+          </p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="p-6 bg-bg-light rounded-2xl border-l-4 border-primary">
+              <h4 class="font-bold text-adiato-dark mb-2">Fundação</h4>
+              <p class="text-sm text-adiato-gray-2">29/11/2012</p>
+            </div>
+            <div class="p-6 bg-bg-light rounded-2xl border-l-4 border-adiato-gray-1">
+              <h4 class="font-bold text-adiato-dark mb-2">Sede</h4>
+              <p class="text-sm text-adiato-gray-2">Gurupi - TO</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fluxo Logística Reversa -->
+  <section id="logistica" class="py-32 bg-adiato-gray relative overflow-hidden">
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <div class="flex flex-col md:flex-row items-center justify-between mb-20 gap-8">
+        <div class="max-w-xl space-y-4">
+          <h2 class="text-4xl font-extrabold">Logística <span class="text-primary">Reversa</span></h2>
+          <p class="text-adiato-gray-2 font-medium">Um ciclo fechado de responsabilidade socioambiental.</p>
+        </div>
+        <div class="flex gap-4">
+          <div class="bg-white p-4 rounded-2xl shadow-sm border border-adiato-gray-1/20 flex items-center gap-3">
+            <lucide-angular [img]="Recycle" class="w-6 h-6 text-primary"></lucide-angular>
+            <span class="font-bold text-sm">100% Sustentável</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+        <!-- Steps with Gray Accents -->
+        <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all relative z-10 group border-b-8 border-adiato-gray-1">
+          <div class="w-14 h-14 bg-adiato-gray-1/10 rounded-2xl flex items-center justify-center text-adiato-dark mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+            <lucide-angular [img]="Users" class="w-7 h-7"></lucide-angular>
+          </div>
+          <span class="text-xs font-black text-adiato-gray-1 uppercase mb-2 block tracking-tighter">Etapa 01</span>
+          <h4 class="text-xl font-bold mb-4">Lavagem Correta</h4>
+          <p class="text-sm text-adiato-gray-2 leading-relaxed">O produtor realiza a tríplice lavagem para garantir a pureza do resíduo.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all relative z-10 group border-b-8 border-primary">
+          <div class="w-14 h-14 bg-adiato-gray-1/10 rounded-2xl flex items-center justify-center text-adiato-dark mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+            <lucide-angular [img]="Calendar" class="w-7 h-7"></lucide-angular>
+          </div>
+          <span class="text-xs font-black text-adiato-gray-1 uppercase mb-2 block tracking-tighter">Etapa 02</span>
+          <h4 class="text-xl font-bold mb-4">Agendamento</h4>
+          <p class="text-sm text-adiato-gray-2 leading-relaxed">Marcação via sistema Adiato para recebimento organizado.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all relative z-10 group border-b-8 border-adiato-gray-2">
+          <div class="w-14 h-14 bg-adiato-gray-1/10 rounded-2xl flex items-center justify-center text-adiato-dark mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+            <lucide-angular [img]="Recycle" class="w-7 h-7"></lucide-angular>
+          </div>
+          <span class="text-xs font-black text-adiato-gray-1 uppercase mb-2 block tracking-tighter">Etapa 03</span>
+          <h4 class="text-xl font-bold mb-4">Centralização</h4>
+          <p class="text-sm text-adiato-gray-2 leading-relaxed">Triagem e armazenamento em nossa unidade de Gurupi.</p>
+        </div>
+
+        <div class="bg-white p-8 rounded-3xl shadow-sm hover:shadow-xl transition-all relative z-10 group border-b-8 border-adiato-dark">
+          <div class="w-14 h-14 bg-adiato-gray-1/10 rounded-2xl flex items-center justify-center text-adiato-dark mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+            <lucide-angular [img]="ShieldCheck" class="w-7 h-7"></lucide-angular>
+          </div>
+          <span class="text-xs font-black text-adiato-gray-1 uppercase mb-2 block tracking-tighter">Etapa 04</span>
+          <h4 class="text-xl font-bold mb-4">Transformação</h4>
+          <p class="text-sm text-adiato-gray-2 leading-relaxed">Envio para reciclagem final, poupando recursos naturais.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Embalômetro Dashboard -->
+  <section id="embalometro" class="py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5 space-y-8">
+          <div class="space-y-4">
+            <h2 class="text-4xl font-extrabold leading-tight tracking-tighter uppercase">Painel <span class="bg-adiato-gray-1 text-white px-3 rotate-[-2deg] inline-block">Impacto</span></h2>
+            <p class="text-adiato-gray-2 leading-relaxed font-bold">
+              Monitoramento estratégico da sustentabilidade no agronegócio tocantinense. Dados que comprovam nossa eficiência.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div class="bg-white p-6 rounded-2xl border-2 border-adiato-gray-1 shadow-md">
+              <span class="text-adiato-gray-2 text-[10px] font-black uppercase tracking-widest block mb-2">Total Recolhido</span>
+              <p class="text-3xl font-black text-adiato-dark">2.4k t</p>
+              <div class="flex items-center gap-1 text-primary text-xs font-bold mt-2">
+                <lucide-angular [img]="ArrowRight" class="w-3 h-3 rotate-[-45deg]"></lucide-angular>
+                +12% vs 2024
+              </div>
+            </div>
+            <div class="bg-white p-6 rounded-2xl border-2 border-adiato-gray-1 shadow-md">
+              <span class="text-adiato-gray-2 text-[10px] font-black uppercase tracking-widest block mb-2">CO2 Evitado</span>
+              <p class="text-3xl font-black text-adiato-dark">850 t</p>
+              <div class="flex items-center gap-1 text-primary text-xs font-bold mt-2">
+                <lucide-angular [img]="ArrowRight" class="w-3 h-3 rotate-[-45deg]"></lucide-angular>
+                Meta Atingida
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 bg-white p-8 rounded-[32px] border border-adiato-gray-1 shadow-2xl scale-in">
+          <div class="flex items-center justify-between mb-8">
+            <h4 class="font-black text-xl uppercase tracking-tighter">Evolução do Recebimento</h4>
+            <div class="flex gap-2">
+              <span class="w-3 h-3 bg-primary rounded-full"></span>
+              <span class="text-xs text-adiato-gray-2 font-bold uppercase">Base 2025</span>
+            </div>
+          </div>
+          <apx-chart
+            [series]="chartOptions.series"
+            [chart]="chartOptions.chart"
+            [xaxis]="chartOptions.xaxis"
+            [stroke]="chartOptions.stroke"
+            [colors]="chartOptions.colors"
+            [fill]="chartOptions.fill"
+            [yaxis]="chartOptions.yaxis"
+            [grid]="chartOptions.grid"
+            [tooltip]="chartOptions.tooltip"
+            [dataLabels]="chartOptions.dataLabels"
+          ></apx-chart>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recebimento Itinerante -->
+  <section id="itinerante" class="py-32 bg-bg-dark text-white relative overflow-hidden">
+    <!-- Grid Pattern -->
+    <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(circle at 2px 2px, rgba(255,255,255,0.1) 1px, transparent 0); background-size: 32px 32px;"></div>
+    
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-8 mb-16">
+        <div class="max-w-2xl space-y-4">
+          <span class="text-primary font-bold uppercase text-sm tracking-widest">Logística Ativa</span>
+          <h2 class="text-4xl md:text-5xl font-bold">Levando <span class="text-primary">Sustentabilidade</span> até o produtor</h2>
+          <p class="text-adiato-gray-1">Confira o cronograma das nossas ações de recebimento itinerante em todo o Tocantins.</p>
+        </div>
+        <button class="bg-white/5 hover:bg-white/10 px-6 py-3 rounded-2xl border border-white/10 flex items-center gap-2 transition-all">
+          <lucide-angular [img]="Download" class="w-5 h-5"></lucide-angular>
+          Baixar Calendário PDF
+        </button>
+      </div>cc
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        @for (event of itinerantEvents; track event.city) {
+          <div class="glass-dark p-6 rounded-3xl flex items-center justify-between hover:border-primary/50 transition-all group">
+            <div class="flex items-center gap-4">
+              <div class="w-12 h-12 bg-white/5 rounded-2xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all">
+                <lucide-angular [img]="MapPin" class="w-6 h-6"></lucide-angular>
+              </div>
+              <div>
+                <h4 class="font-bold text-lg">{{ event.city }}</h4>
+                <p class="text-adiato-gray-1 text-sm">{{ event.date }}</p>
+              </div>
+            </div>
+            <div 
+              class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest"
+              [class.bg-primary/20]="event.status === 'Confirmado'"
+              [class.text-primary]="event.status === 'Confirmado'"
+              [class.bg-white/10]="event.status !== 'Confirmado'"
+              [class.text-adiato-gray-1]="event.status !== 'Confirmado'"
+            >
+              {{ event.status }}
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Agendamento Section -->
+  <section id="agendar" class="py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="bg-bg-light rounded-[48px] overflow-hidden border border-gray-100 flex flex-col lg:flex-row shadow-2xl">
+        <div class="lg:w-2/5 relative p-12 bg-primary text-white flex flex-col justify-between">
+          <div class="absolute inset-0 opacity-10">
+            <img src="https://images.unsplash.com/photo-1495107336281-1633399f13f7?q=80&w=2670&auto=format&fit=crop" alt="Campo de girassóis" class="w-full h-full object-cover">
+          </div>
+          
+          <div class="relative z-10 space-y-6">
+            <div class="w-16 h-16 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center">
+              <lucide-angular [img]="Calendar" class="w-8 h-8"></lucide-angular>
+            </div>
+            <h2 class="text-4xl font-bold leading-tight">Agende sua Entrega Online</h2>
+            <p class="text-white/80 leading-relaxed">
+              Otimize seu tempo no campo reservando o seu horário. Garanta um atendimento rápido e eficiente.
+            </p>
+          </div>
+
+          <div class="relative z-10 space-y-6">
+            <div class="flex items-center gap-4 py-4 border-t border-white/20">
+              <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center">
+                <lucide-angular [img]="CheckCircle2" class="w-5 h-5 text-white"></lucide-angular>
+              </div>
+              <p class="text-sm font-medium">Resposta em até 24h úteis</p>
+            </div>
+            <div class="flex items-center gap-4 py-4 border-t border-white/20">
+              <div class="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center">
+                <lucide-angular [img]="CheckCircle2" class="w-5 h-5 text-white"></lucide-angular>
+              </div>
+              <p class="text-sm font-medium">Protocolo digital de entrega</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:w-3/5 p-8 md:p-16">
+          @if (!formSubmitted) {
+            <form [formGroup]="bookingForm" (ngSubmit)="onSubmit()" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div class="space-y-2">
+                <label for="producerName" class="text-sm font-bold text-adiato-dark">Nome do Produtor</label>
+                <input id="producerName" formControlName="producerName" type="text" class="w-full bg-white border border-gray-200 p-4 rounded-2xl focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Ex: João da Silva">
+              </div>
+              <div class="space-y-2">
+                <label for="farmName" class="text-sm font-bold text-adiato-dark">Fazenda</label>
+                <input id="farmName" formControlName="farmName" type="text" class="w-full bg-white border border-gray-200 p-4 rounded-2xl focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Nome da propriedade">
+              </div>
+              <div class="space-y-2">
+                <label for="city" class="text-sm font-bold text-adiato-dark">Município</label>
+                <input id="city" formControlName="city" type="text" class="w-full bg-white border border-gray-200 p-4 rounded-2xl focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Sua localização">
+              </div>
+              <div class="space-y-2">
+                <label for="phone" class="text-sm font-bold text-adiato-dark">WhatsApp / Telefone</label>
+                <input id="phone" formControlName="phone" type="tel" class="w-full bg-white border border-gray-200 p-4 rounded-2xl focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="(63) 00000-0000">
+              </div>
+              <div class="space-y-2">
+                <label for="quantity" class="text-sm font-bold text-adiato-dark">Qtd. Embalagens</label>
+                <input id="quantity" formControlName="quantity" type="number" class="w-full bg-white border border-gray-200 p-4 rounded-2xl focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Ex: 150">
+              </div>
+              <div class="space-y-2">
+                <label for="preferredDate" class="text-sm font-bold text-adiato-dark">Data Desejada</label>
+                <input id="preferredDate" formControlName="preferredDate" type="date" class="w-full bg-white border border-gray-200 p-4 rounded-2xl focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all">
+              </div>
+              <div class="space-y-2 md:col-span-2">
+                <label for="notes" class="text-sm font-bold text-adiato-dark">Observações</label>
+                <textarea id="notes" formControlName="notes" rows="4" class="w-full bg-white border border-gray-200 p-4 rounded-2xl focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Detalhes adicionais..."></textarea>
+              </div>
+              <div class="md:col-span-2 pt-4">
+                <button [disabled]="!bookingForm.valid" type="submit" class="w-full bg-primary hover:bg-primary-dark disabled:bg-gray-300 text-white font-bold py-5 rounded-2xl flex items-center justify-center gap-3 shadow-lg shadow-primary/20 transition-all active:scale-[0.98]">
+                  Enviar Agendamento
+                  <lucide-angular [img]="ArrowRight" class="w-5 h-5"></lucide-angular>
+                </button>
+              </div>
+            </form>
+          } @else {
+            <div class="h-full flex flex-col items-center justify-center text-center space-y-6 py-20 animate-in fade-in zoom-in">
+              <div class="w-24 h-24 bg-primary rounded-full flex items-center justify-center text-white">
+                <lucide-angular [img]="CheckCircle2" class="w-12 h-12"></lucide-angular>
+              </div>
+              <h3 class="text-3xl font-bold">Reserva Solicitada!</h3>
+              <p class="text-adiato-gray-2 max-w-sm">Recebemos seu agendamento. Nossa equipe entrará em contato via WhatsApp para confirmar o horário.</p>
+              <button (click)="formSubmitted = false" class="text-primary font-bold hover:underline">Voltar ao formulário</button>
+            </div>
+          }
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campanhas Sociais -->
+  <section id="campanhas" class="py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center max-w-3xl mx-auto mb-24 space-y-4">
+        <span class="text-primary-dark font-bold uppercase text-sm tracking-widest">Responsabilidade</span>
+        <h2 class="text-4xl font-bold">Nosso Impacto <span class="text-primary">além do Campo</span></h2>
+        <p class="text-adiato-gray-2 leading-relaxed">A ADIATO não recicla apenas embalagens, transformamos vidas através de projetos de educação e assistência social no Tocantins.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+        @for (project of socialProjects; track project.title) {
+          <div class="group h-full flex flex-col">
+            <div class="relative aspect-video rounded-[32px] overflow-hidden mb-8 shadow-xl">
+              <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?q=80&w=2626&auto=format&fit=crop" alt="Pessoas reciclando" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+              <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-4 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-widest text-primary">
+                {{ project.tag }}
+              </div>
+            </div>
+            <div class="space-y-4 flex-grow">
+              <div class="w-12 h-12 bg-primary/10 rounded-2xl flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all">
+                <lucide-angular [img]="project.icon" class="w-6 h-6"></lucide-angular>
+              </div>
+              <h4 class="text-2xl font-bold">{{ project.title }}</h4>
+              <p class="text-adiato-gray-2 leading-relaxed">{{ project.desc }}</p>
+              <a href="#" class="inline-flex items-center gap-2 text-primary font-bold group-hover:gap-4 transition-all">
+                Saber mais
+                <lucide-angular [img]="ChevronRight" class="w-4 h-4"></lucide-angular>
+              </a>
+            </div>
+          </div>
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Educação Ambiental -->
+  <section id="educacao" class="py-32 bg-bg-light relative overflow-hidden">
+     <!-- Floating Action Elements -->
+     <div class="absolute -top-24 -right-24 w-96 h-96 bg-primary/5 rounded-full blur-[100px]"></div>
+     
+     <div class="max-w-7xl mx-auto px-6 relative z-10">
+       <div class="grid lg:grid-cols-2 gap-20 items-center">
+         <div class="space-y-10">
+           <div class="space-y-6">
+             <h2 class="text-4xl md:text-5xl font-bold leading-tight">Guia da <span class="text-primary-dark">Preservação</span></h2>
+             <p class="text-adiato-gray-2 text-lg">A informação é a nossa ferramenta mais poderosa contra a poluição ambiental.</p>
+           </div>
+           
+           <div class="space-y-4">
+             @for (card of educationalCards; track card.title) {
+               <div class="bg-white p-6 rounded-[24px] border border-gray-100 flex items-center justify-between group hover:border-primary/30 transition-all cursor-pointer">
+                 <div class="flex items-center gap-6">
+                   <div class="w-12 h-12 bg-primary/5 rounded-xl flex items-center justify-center text-primary font-bold group-hover:bg-primary group-hover:text-white transition-all">
+                     0{{ $index + 1 }}
+                   </div>
+                   <div>
+                     <h4 class="font-bold text-lg">{{ card.title }}</h4>
+                     <p class="text-sm text-adiato-gray-2">{{ card.desc }}</p>
+                   </div>
+                 </div>
+                 <lucide-angular [img]="ExternalLink" class="w-5 h-5 text-gray-300 group-hover:text-primary transition-colors"></lucide-angular>
+               </div>
+             }
+           </div>
+         </div>
+
+         <div class="relative">
+           <div class="aspect-[4/5] rounded-[48px] overflow-hidden shadow-2xl scale-in">
+             <div class="absolute inset-0 bg-primary/20 mix-blend-multiply"></div>
+             <img src="https://images.unsplash.com/photo-1544333346-64e4fe18274b?q=80&w=2670&auto=format&fit=crop" alt="Educação ambiental no campo" class="w-full h-full object-cover">
+             <!-- Video Play Button Overlay -->
+             <button class="absolute inset-0 m-auto w-24 h-24 bg-white/30 backdrop-blur-md rounded-full border border-white/40 flex items-center justify-center group">
+               <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white transition-transform group-hover:scale-110">
+                 <lucide-angular [img]="Play" class="w-8 h-8 ml-1"></lucide-angular>
+               </div>
+             </button>
+           </div>
+           
+           <!-- Bottom Tag -->
+           <div class="absolute bottom-10 -right-4 glass p-6 rounded-3xl max-w-xs scale-in">
+              <p class="text-white font-bold leading-tight">"A saúde do campo é o futuro da nossa mesa."</p>
+              <div class="w-10 h-1 bg-white/50 mt-4 rounded-full"></div>
+           </div>
+         </div>
+       </div>
+     </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contato" class="py-32 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid lg:grid-cols-2 gap-20">
+        <div class="space-y-12">
+          <div class="space-y-6">
+            <h2 class="text-4xl md:text-5xl font-bold">Vamos cultivar uma <span class="text-primary">parceria</span>?</h2>
+            <p class="text-adiato-gray-2 text-lg">Estamos prontos para atender você, tirar dúvidas e planejar coletas em sua região.</p>
+          </div>
+
+          <div class="space-y-8">
+            <div class="flex gap-6">
+              <div class="w-14 h-14 bg-bg-light rounded-2xl flex items-center justify-center text-primary flex-shrink-0">
+                <lucide-angular [img]="MapPin" class="w-7 h-7"></lucide-angular>
+              </div>
+              <div>
+                <h4 class="font-bold text-xl mb-1">Localização</h4>
+                <p class="text-adiato-gray-2 leading-relaxed">Gurupi - Tocantins, Brasil. Sede Regional Sul.</p>
+              </div>
+            </div>
+            <div class="flex gap-6">
+              <div class="w-14 h-14 bg-bg-light rounded-2xl flex items-center justify-center text-primary flex-shrink-0">
+                <lucide-angular [img]="Phone" class="w-7 h-7"></lucide-angular>
+              </div>
+              <div>
+                <h4 class="font-bold text-xl mb-1">WhatsApp de Atendimento</h4>
+                <p class="text-adiato-gray-2 leading-relaxed">(63) 9 9948-0521</p>
+                <p class="text-xs text-primary font-bold mt-1 tracking-widest uppercase">Disponível agora</p>
+              </div>
+            </div>
+            <div class="flex gap-6">
+              <div class="w-14 h-14 bg-bg-light rounded-2xl flex items-center justify-center text-primary flex-shrink-0">
+                <lucide-angular [img]="Mail" class="w-7 h-7"></lucide-angular>
+              </div>
+              <div>
+                <h4 class="font-bold text-xl mb-1">E-mail Institucional</h4>
+                <p class="text-adiato-gray-2 leading-relaxed">contato&#64;adiato.org.br</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-8 flex gap-4">
+            <a href="#" class="w-12 h-12 bg-bg-light rounded-full flex items-center justify-center text-adiato-dark hover:bg-primary hover:text-white transition-all">
+              <lucide-angular [img]="Instagram" class="w-6 h-6"></lucide-angular>
+            </a>
+            <a href="#" class="w-12 h-12 bg-bg-light rounded-full flex items-center justify-center text-adiato-dark hover:bg-primary hover:text-white transition-all">
+              <lucide-angular [img]="MessageCircle" class="w-6 h-6"></lucide-angular>
+            </a>
+          </div>
+        </div>
+
+        <div class="relative">
+          <!-- Google Maps Placeholder/Design -->
+          <div class="w-full h-[500px] bg-bg-light rounded-[48px] overflow-hidden border border-gray-100 shadow-xl relative scale-in">
+             <div class="absolute inset-0 bg-primary/5 opacity-50 z-0"></div>
+             <!-- Mock Map View -->
+             <div class="absolute inset-0 flex items-center justify-center z-10">
+               <div class="flex flex-col items-center">
+                 <div class="w-16 h-16 bg-primary rounded-full animate-bounce flex items-center justify-center text-white border-4 border-white shadow-xl">
+                   <lucide-angular [img]="MapPin" class="w-8 h-8"></lucide-angular>
+                 </div>
+                 <div class="mt-4 bg-white px-6 py-3 rounded-full shadow-lg border border-gray-100 flex items-center gap-3">
+                   <span class="font-bold">ADIATO Gurupi</span>
+                   <lucide-angular [img]="ArrowRight" class="w-4 h-4 text-primary"></lucide-angular>
+                 </div>
+               </div>
+             </div>
+             <!-- Map Visual Mock -->
+             <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?q=80&w=2666&auto=format&fit=crop" alt="Mapa regional" class="w-full h-full object-cover grayscale opacity-30">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Social/WhatsApp Floating -->
+  <a href="https://wa.me/5563999480521" target="_blank" class="fixed bottom-8 right-8 w-16 h-16 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl z-50 hover:scale-110 transition-transform hover:rotate-6">
+    <lucide-angular [img]="MessageCircle" class="w-10 h-10"></lucide-angular>
+    <span class="absolute -top-2 -left-2 bg-primary-dark text-white text-[10px] font-bold px-2 py-1 rounded-full uppercase tracking-widest animate-pulse">Online</span>
+  </a>
+</main>
+
+<app-footer></app-footer>

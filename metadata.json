@@ -1,0 +1,10 @@
+{
+  "name": "ADIATO - Sustentabilidade Agrotech",
+  "description": "Associação dos Distribuidores de Insumos Agropecuários do Estado do Tocantins. Logística reversa e sustentabilidade no agronegócio.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
